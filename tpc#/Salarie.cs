@@ -20,12 +20,11 @@ namespace tpc_
         public double Salaire { get => salaire; set => salaire = value; }
         public double Tauxcs { get => tauxcs; set => tauxcs = value; }
 
-        public Salarie(int pMatricule, string pNom, string pPrenom, double pSalaire, double pTaux) {
+        public Salarie(int pMatricule, string pNom, string pPrenom, double pSalaire) {
             this.matricule = pMatricule;
             this.nom = pNom;
             this.prenom = pPrenom;
             this.salaire = pSalaire;
-            this.tauxcs = pTaux;
 
         
         }
